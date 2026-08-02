@@ -1,0 +1,248 @@
+# DevOps Learner 学习进度
+# 此文件由 AI 导师自动维护，也可手动编辑
+# Last updated: 2026-08-02
+
+student:
+  name: ""
+  start_date: ""
+  target_role: "SRE/DevOps"
+
+current:
+  module: 1
+  phase: "基础筑基"
+  position: "readme"          # readme | labs | cloud-lab | checkpoint | done
+  pace: "normal"              # fast | normal | slow
+
+modules:
+  01:
+    title: "Linux 进阶"
+    status: "not_started"     # not_started | in_progress | completed
+    started_date: ""
+    completed_date: ""
+    readme: false
+    labs: false
+    cloud_lab: false
+    checkpoint:
+      completed: false
+      score: null
+      rating: null            # excellent | good | fair | poor
+      date: ""
+      weak_areas: []
+    notes: ""
+
+  02:
+    title: "Shell 脚本与自动化"
+    status: "not_started"
+    started_date: ""
+    completed_date: ""
+    readme: false
+    labs: false
+    cloud_lab: false
+    checkpoint:
+      completed: false
+      score: null
+      rating: null
+      date: ""
+      weak_areas: []
+    notes: ""
+
+  03:
+    title: "Git 高级工作流"
+    status: "not_started"
+    started_date: ""
+    completed_date: ""
+    readme: false
+    labs: false
+    cloud_lab: false
+    checkpoint:
+      completed: false
+      score: null
+      rating: null
+      date: ""
+      weak_areas: []
+    notes: ""
+
+  04:
+    title: "网络基础"
+    status: "not_started"
+    started_date: ""
+    completed_date: ""
+    readme: false
+    labs: false
+    cloud_lab: false
+    checkpoint:
+      completed: false
+      score: null
+      rating: null
+      date: ""
+      weak_areas: []
+    notes: ""
+
+  05:
+    title: "Docker 容器化"
+    status: "not_started"
+    started_date: ""
+    completed_date: ""
+    readme: false
+    labs: false
+    cloud_lab: false
+    checkpoint:
+      completed: false
+      score: null
+      rating: null
+      date: ""
+      weak_areas: []
+    notes: ""
+
+  06:
+    title: "Docker Compose 多容器编排"
+    status: "not_started"
+    started_date: ""
+    completed_date: ""
+    readme: false
+    labs: false
+    cloud_lab: false
+    checkpoint:
+      completed: false
+      score: null
+      rating: null
+      date: ""
+      weak_areas: []
+    notes: ""
+
+  07:
+    title: "GitHub Actions CI/CD"
+    status: "not_started"
+    started_date: ""
+    completed_date: ""
+    readme: false
+    labs: false
+    cloud_lab: false
+    checkpoint:
+      completed: false
+      score: null
+      rating: null
+      date: ""
+      weak_areas: []
+    notes: ""
+
+  08:
+    title: "Kubernetes 核心"
+    status: "not_started"
+    started_date: ""
+    completed_date: ""
+    readme: false
+    labs: false
+    cloud_lab: false
+    checkpoint:
+      completed: false
+      score: null
+      rating: null
+      date: ""
+      weak_areas: []
+    notes: ""
+
+  09:
+    title: "阿里云 ACK 实战"
+    status: "not_started"
+    started_date: ""
+    completed_date: ""
+    readme: false
+    labs: false
+    cloud_lab: false
+    checkpoint:
+      completed: false
+      score: null
+      rating: null
+      date: ""
+      weak_areas: []
+    notes: ""
+
+  10:
+    title: "Terraform IaC"
+    status: "not_started"
+    started_date: ""
+    completed_date: ""
+    readme: false
+    labs: false
+    cloud_lab: false
+    checkpoint:
+      completed: false
+      score: null
+      rating: null
+      date: ""
+      weak_areas: []
+    notes: ""
+
+  11:
+    title: "Ansible 配置管理"
+    status: "not_started"
+    started_date: ""
+    completed_date: ""
+    readme: false
+    labs: false
+    cloud_lab: false
+    checkpoint:
+      completed: false
+      score: null
+      rating: null
+      date: ""
+      weak_areas: []
+    notes: ""
+
+  12:
+    title: "监控体系"
+    status: "not_started"
+    started_date: ""
+    completed_date: ""
+    readme: false
+    labs: false
+    cloud_lab: false
+    checkpoint:
+      completed: false
+      score: null
+      rating: null
+      date: ""
+      weak_areas: []
+    notes: ""
+
+  13:
+    title: "日志体系"
+    status: "not_started"
+    started_date: ""
+    completed_date: ""
+    readme: false
+    labs: false
+    cloud_lab: false
+    checkpoint:
+      completed: false
+      score: null
+      rating: null
+      date: ""
+      weak_areas: []
+    notes: ""
+
+  14:
+    title: "综合实战项目"
+    status: "not_started"
+    started_date: ""
+    completed_date: ""
+    readme: false
+    labs: false
+    cloud_lab: false
+    checkpoint:
+      completed: false
+      score: null
+      rating: null
+      date: ""
+      weak_areas: []
+    notes: ""
+
+stats:
+  total_checkpoints_taken: 0
+  average_score: null
+  modules_completed: 0
+  current_streak_days: 0
+  last_study_date: ""
+
+review_queue: []

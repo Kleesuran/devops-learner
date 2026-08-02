@@ -33,3 +33,7 @@ Thumbs.db
 # Temporary
 tmp/
 temp/
+
+# Progress backups (main progress.yaml is tracked)
+progress.yaml.bak
+progress.*.bak
