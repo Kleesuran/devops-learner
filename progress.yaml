@@ -1,41 +1,41 @@
 # DevOps Learner 学习进度
 # 此文件由 AI 导师自动维护，也可手动编辑
-# Last updated: 2026-08-02
+# Last updated: 2026-08-18
 
 student:
-  name: ""
-  start_date: ""
+  name: "Kleesuran"
+  start_date: "2026-08-03"
   target_role: "SRE/DevOps"
 
 current:
-  module: 1
-  phase: "基础筑基"
-  position: "readme"          # readme | labs | cloud-lab | checkpoint | done
-  pace: "normal"              # fast | normal | slow
+  module: 5
+  phase: "容器化与 CI/CD"
+  position: "readme"           # readme | labs | cloud-lab | checkpoint | done
+  pace: "normal"               # fast | normal | slow
 
 modules:
   01:
     title: "Linux 进阶"
-    status: "not_started"     # not_started | in_progress | completed
-    started_date: ""
-    completed_date: ""
-    readme: false
-    labs: false
-    cloud_lab: false
+    status: "completed"
+    started_date: "2026-08-03"
+    completed_date: "2026-08-08"
+    readme: true
+    labs: true
+    cloud_lab: true
     checkpoint:
       completed: false
       score: null
-      rating: null            # excellent | good | fair | poor
+      rating: null
       date: ""
       weak_areas: []
-    notes: ""
+    notes: "学生选择跳过 checkpoint，直接进入下一模块"
 
   02:
     title: "Shell 脚本与自动化"
-    status: "not_started"
-    started_date: ""
-    completed_date: ""
-    readme: false
+    status: "completed"
+    started_date: "2026-08-08"
+    completed_date: "2026-08-08"
+    readme: true
     labs: false
     cloud_lab: false
     checkpoint:
@@ -44,30 +44,39 @@ modules:
       rating: null
       date: ""
       weak_areas: []
-    notes: ""
+    notes: "学生选择跳过实验和 checkpoint，直接进入下一模块"
 
   03:
     title: "Git 高级工作流"
-    status: "not_started"
-    started_date: ""
+    status: "in_progress"
+    started_date: "2026-08-13"
     completed_date: ""
-    readme: false
+    readme: true
     labs: false
     cloud_lab: false
     checkpoint:
-      completed: false
-      score: null
-      rating: null
-      date: ""
-      weak_areas: []
-    notes: ""
+      completed: true
+      score: 58
+      rating: "一般"
+      date: "2026-08-17"
+      weak_areas:
+        - "交互式 rebase 动作细节（pick/squash/reword/drop）"
+        - "git push --force-with-lease 原理"
+        - "git revert 机制（反转提交而非删除）"
+        - "git cherry-pick（移植的是 commit 不是文件）"
+        - "GitHub Flow 核心规则"
+        - "Git Flow release 分支"
+        - "Squash/Merge/Rebase 三种 PR 合并方式"
+        - "git rm --cached 移除已跟踪文件"
+        - "reset 与 rm 的参数区别（--mixed vs --cached）"
+    notes: "重启模块三；checkpoint 先于实验进行，得分 58%（一般）。概念推理强、实操经验弱，建议完成 labs（git-sandbox / team-collab）后复测"
 
   04:
     title: "网络基础"
-    status: "not_started"
-    started_date: ""
+    status: "in_progress"
+    started_date: "2026-08-17"
     completed_date: ""
-    readme: false
+    readme: true
     labs: false
     cloud_lab: false
     checkpoint:
@@ -76,12 +85,12 @@ modules:
       rating: null
       date: ""
       weak_areas: []
-    notes: ""
+    notes: "2026-08-18 完成 Lab 1（DNS 排查）；云实验进行中：CLI 配置完成（RAM 子用户+最小权限），安全组加固完成（SSH 限源 IP、删 3389），ECS i-f8zhxid30w37vq2y6xxg（cn-heyuan）可用，Lab 2（iptables）进行中。SSH 直连故障待复盘"
 
   05:
     title: "Docker 容器化"
-    status: "not_started"
-    started_date: ""
+    status: "in_progress"
+    started_date: "2026-08-18"
     completed_date: ""
     readme: false
     labs: false
@@ -239,10 +248,17 @@ modules:
     notes: ""
 
 stats:
-  total_checkpoints_taken: 0
-  average_score: null
-  modules_completed: 0
-  current_streak_days: 0
-  last_study_date: ""
+  total_checkpoints_taken: 1
+  average_score: 58
+  modules_completed: 2
+  current_streak_days: 2
+  last_study_date: "2026-08-18"
 
-review_queue: []
+review_queue:
+  - module: 3
+    items:
+      - "git revert 与 reset 的区别及各自适用场景"
+      - "git cherry-pick 的正确用法（移植 commit）"
+      - "交互式 rebase 实操（pick/squash/reword/drop）"
+      - "GitHub Flow 及三种 PR 合并方式"
+      - "git rm --cached 处理已跟踪文件"
