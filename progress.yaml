@@ -11,7 +11,7 @@ current:
   module: 5
   phase: "容器化与 CI/CD"
   position: "readme"           # readme | labs | cloud-lab | checkpoint | done
-  pace: "normal"               # fast | normal | slow
+  pace: "slow"                 # fast | normal | slow
 
 modules:
   01:
@@ -96,12 +96,20 @@ modules:
     labs: false
     cloud_lab: false
     checkpoint:
-      completed: false
-      score: null
-      rating: null
-      date: ""
-      weak_areas: []
-    notes: ""
+      completed: true
+      score: 58
+      rating: "一般"
+      date: "2026-08-20"
+      weak_areas:
+        - "Union FS 的真正作用（分层/CoW，而非持久化）"
+        - "退出码公式 128+信号编号（137=SIGKILL，143=SIGTERM）"
+        - "层缓存顺序优化的因果链（失效向后传播）"
+        - "多阶段构建 COPY --from=builder 指令"
+        - "ADD 的额外能力（解压 tar、下载 URL）"
+        - "容器内置 DNS 组件名（dns.podman/aardvark-dns）"
+        - "Volume vs Bind Mount 区别与场景"
+        - "非 root 可写目录的正确处理（chown / volume 属主）"
+    notes: "2026-08-18 学生主动要求从基础实操学起，节奏切 slow，实操为主线。podman 6.1.0 rootless。实操已完成：第一容器/Namespace体感、生命周期与退出码、Dockerfile+nginx+端口映射、层缓存、Volume、自定义网络+DNS、非root安全。2026-08-20 checkpoint 58%（一般）：机制理解好、精确术语与指令名薄弱；建议完成 labs（01 多阶段构建/02 安全加固）后复测"
 
   06:
     title: "Docker Compose 多容器编排"
@@ -248,11 +256,11 @@ modules:
     notes: ""
 
 stats:
-  total_checkpoints_taken: 1
+  total_checkpoints_taken: 2
   average_score: 58
   modules_completed: 2
-  current_streak_days: 2
-  last_study_date: "2026-08-18"
+  current_streak_days: 1
+  last_study_date: "2026-08-20"
 
 review_queue:
   - module: 3
@@ -262,3 +270,11 @@ review_queue:
       - "交互式 rebase 实操（pick/squash/reword/drop）"
       - "GitHub Flow 及三种 PR 合并方式"
       - "git rm --cached 处理已跟踪文件"
+  - module: 5
+    items:
+      - "Union FS 的作用（分层/CoW）与可写层生命周期"
+      - "退出码公式 128+信号编号"
+      - "层缓存顺序优化（失效向后传播）"
+      - "多阶段构建 COPY --from=builder"
+      - "Volume vs Bind Mount 场景"
+      - "非 root 容器可写目录处理（chown）"
