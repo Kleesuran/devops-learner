@@ -1,5 +1,5 @@
 # Terraform
-.terraform/
+**/.terraform/
 *.tfstate
 *.tfstate.*
 *.tfvars
@@ -9,31 +9,44 @@ override.tf.json
 *_override.tf
 *_override.tf.json
 
-# Secrets
+# Secrets & Credentials
 *.pem
 *.key
 *.crt
 .env
 .env.*
+*alicloud*.json
+*credentials*
 
-# OS
+# OS & Editor
 .DS_Store
 Thumbs.db
-
-# IDE
 .idea/
 .vscode/
 *.swp
 *.swo
 *~
 
-# Logs
+# Logs & Temporary Files
 *.log
-
-# Temporary
 tmp/
 temp/
+**/tmp/
+**/temp/
 
-# Progress backups (main progress.yaml is tracked)
+# Lab Sandboxes & Temporary Repos
+**/labs/git-sandbox/
+**/labs/team-collab/
+**/labs/*-sandbox/
+**/cloud-lab/*-sandbox/
+
+# Build & Container Artifacts
+*.tar
+*.tar.gz
+*.iso
+dist/
+build/
+
+# Progress backups
 progress.yaml.bak
 progress.*.bak
