@@ -1,6 +1,6 @@
 # DevOps Learner 学习进度
 # 此文件由 AI 导师自动维护，也可手动编辑
-# Last updated: 2026-08-18
+# Last updated: 2026-08-25
 
 student:
   name: "Kleesuran"
@@ -10,7 +10,7 @@ student:
 current:
   module: 5
   phase: "容器化与 CI/CD"
-  position: "readme"           # readme | labs | cloud-lab | checkpoint | done
+  position: "labs"                 # readme | labs | cloud-lab | checkpoint | done
   pace: "slow"                 # fast | normal | slow
 
 modules:
@@ -94,7 +94,7 @@ modules:
     completed_date: ""
     readme: false
     labs: false
-    cloud_lab: false
+    cloud_lab: true
     checkpoint:
       completed: true
       score: 58
@@ -109,7 +109,7 @@ modules:
         - "容器内置 DNS 组件名（dns.podman/aardvark-dns）"
         - "Volume vs Bind Mount 区别与场景"
         - "非 root 可写目录的正确处理（chown / volume 属主）"
-    notes: "2026-08-18 学生主动要求从基础实操学起，节奏切 slow，实操为主线。podman 6.1.0 rootless。实操已完成：第一容器/Namespace体感、生命周期与退出码、Dockerfile+nginx+端口映射、层缓存、Volume、自定义网络+DNS、非root安全。2026-08-20 checkpoint 58%（一般）：机制理解好、精确术语与指令名薄弱；建议完成 labs（01 多阶段构建/02 安全加固）后复测"
+    notes: "2026-08-18 学生主动要求从基础实操学起，节奏切 slow，实操为主线。podman 6.1.0 rootless。实操已完成：第一容器/Namespace体感、生命周期与退出码、Dockerfile+nginx+端口映射、层缓存、Volume、自定义网络+DNS、非root安全。2026-08-20 checkpoint 58%（一般）：机制理解好、精确术语与指令名薄弱；建议完成 labs（01 多阶段构建/02 安全加固）后复测。2026-08-25 暂停模块，重温 DevOps 全景（理念三原则/五层基础架构/Pets-vs-Cattle/工具链闭环），理念与架构层回答良好；顺带澄清 git revert（反向提交而非删除历史），关联 Module 03 复习项。2026-08-29 恢复云实验（ACR）：青岛地域个人版实例已登录（普通用户凭证，避开 sudo 坑），命名空间 devops-learner、仓库 devops-learner01（本地仓库模式）；已推送 v1.0.0/v1.1.0，亲手验证层缓存与增量推送（仅 1 个 blob 重传）；排查过启动时序导致的 connection reset（容器未就绪先 curl）；拉取闭环验证成功；顺带学习 SIGTERM→SIGKILL 优雅停机。生命周期规则：个人版无自动清理规则（企业版功能），学生选择跳过，概念已理解（存储成本/版本墙/机制>人工）。安全扫描：ACR 扫描为企业版功能，改用本地 Trivy 完成（启用 podman.socket 解决连接问题）；结果 19 个漏洞（3C/16H）全部来自 debian 基础镜像层，pip 依赖 0 漏洞；理解了 fixed/affected/fix_deferred 三种状态与缓解思路。步骤 5/6 跳过"
 
   06:
     title: "Docker Compose 多容器编排"
@@ -260,7 +260,7 @@ stats:
   average_score: 58
   modules_completed: 2
   current_streak_days: 1
-  last_study_date: "2026-08-20"
+  last_study_date: "2026-08-29"
 
 review_queue:
   - module: 3

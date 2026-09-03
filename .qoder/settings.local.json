@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(podman login --get-login crpi-y6v1n79259ck66nm.cn-qingdao.personal.cr.aliyuncs.com 2>&1; echo \"---\"; ls -la ~/.config/containers/auth.json ~/.docker/config.json 2>&1)",
+      "Bash(podman --version; echo \"---\"; ls -la /run/user/$\\(id -u\\)/containers/auth.json 2>&1; echo \"---\"; podman pull crpi-y6v1n79259ck66nm.cn-qingdao.personal.cr.aliyuncs.com/devops-learner/devops-learner01:v1.0.0 2>&1 | tail -5)",
+      "Bash(systemctl --user is-active podman.socket || systemctl --user enable --now podman.socket; ls /run/user/1000/podman/podman.sock)",
+      "Bash(trivy image --severity HIGH,CRITICAL localhost/flask-app:v1.1.0 > /tmp/trivy-scan.txt 2>&1; echo \"exit: $?\"; wc -l /tmp/trivy-scan.txt)"
+    ]
+  }
+}
